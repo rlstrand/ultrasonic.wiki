@@ -1,7 +1,7 @@
 
 # Background
 
-Accurately measuring a pulse width with a traditional MCU usually relies on a hardware timer that can be either gated by and external signal or the use of a timer's input capture function.  Using either of these two methods can avoid issues with other compute loads on the processor.
+Accurately measuring a pulse width with a traditional MCU usually relies on a hardware timer that can be either gated by an external signal or the use of a timer's input capture function.  Using either of these two methods can avoid issues with other compute loads on the processor.
 
 Since the Raspberry Pi does not have either of these two hardware methods accurate pulse measurement becomes harder. 
  Traditionally to measure a pulse width on the Raspberry Pi one can poll for a pin to change state and read the time at each event.  One can also set up user land edge event callbacks to avoid polling.  In either case the accuracy is affected by other tasks running on the Pi.
