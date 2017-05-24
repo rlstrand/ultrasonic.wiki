@@ -1,7 +1,4 @@
-Welcome to the ultrasonic wiki!
-ultrasonic
-
-ultrasonic sensor code
+# Welcome to the ultrasonic wiki!
 
 The folder pi_code contains code for reading an ultrasonic distance sensor with a Raspberry Pi.
 
